@@ -9,7 +9,7 @@
       href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&family=Prompt:wght@300;400;500&family=IBM+Plex+Sans+Thai:wght@300;400;500&display=swap"
       rel="stylesheet"
     />
-    <title>ภัททิยา & ภัทรพงศ์ | Wedding Invitation</title>
+    <title>ภัททิยา & พัทรพงศ์ | Wedding Invitation</title>
     <style>
       :root {
         --primary-blue: #0b1957;
@@ -38,7 +38,7 @@
       body {
         font-family: var(--font-body);
         color: var(--text-color);
-        background-color: var(--bright-cream);
+        background: linear-gradient(180deg, #f9f3ea 0%, #f4efe8 100%);
         overflow-x: hidden;
         line-height: 1.6;
       }
@@ -192,7 +192,7 @@
         position: absolute;
         top: 0; left: 0;
         width: 100%; height: 100%;
-        background-image: url("https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=2000&auto=format&fit=crop");
+        background-image: url("https://images.unsplash.com/photo-1520854221256-17451cc331bf?q=80&w=1600&auto=format&fit=crop");
         background-size: cover;
         background-position: center;
         filter: brightness(0.65);
@@ -279,14 +279,14 @@
 
       /* === Sections === */
       section {
-        padding: 100px 20px;
-        max-width: 1100px;
+        padding: 90px 20px 100px;
+        max-width: 1120px;
         margin: 0 auto;
       }
 
       .section-title-wrap {
         text-align: center;
-        margin-bottom: 60px;
+        margin-bottom: 50px;
       }
       .section-title-wrap h2 {
         font-size: 3em;
@@ -294,6 +294,7 @@
         display: inline-block;
         padding-bottom: 15px;
         color: var(--primary-blue);
+        letter-spacing: 0.04em;
       }
       .section-title-wrap h2::after {
         content: "";
@@ -301,9 +302,9 @@
         bottom: 0;
         left: 50%;
         transform: translateX(-50%);
-        width: 70px;
+        width: 82px;
         height: 2px;
-        background-color: var(--primary-blue);
+        background: linear-gradient(90deg, transparent, var(--primary-blue), transparent);
       }
 
       /* === Couple === */
@@ -313,13 +314,15 @@
         align-items: center;
         gap: 30px;
         text-align: center;
+        max-width: 980px;
+        margin: 0 auto;
       }
 
       .couple-member {
-        background: var(--white);
-        padding: 40px;
-        border-radius: 20px;
-        box-shadow: 0 15px 35px rgba(11, 25, 87, 0.04);
+        background: linear-gradient(180deg, #ffffff 0%, #f8f4ee 100%);
+        padding: 42px 34px 36px;
+        border-radius: 26px;
+        box-shadow: 0 18px 35px rgba(11, 25, 87, 0.05);
         border: 1px solid rgba(11, 25, 87, 0.03);
       }
 
@@ -429,20 +432,21 @@
       /* === Gallery === */
       .gallery-grid {
         display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        grid-auto-rows: 240px;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
         gap: 16px;
+        align-items: stretch;
       }
 
       .gallery-item {
         position: relative;
         overflow: hidden;
-        border-radius: 16px;
-        box-shadow: 0 10px 25px rgba(11, 25, 87, 0.04);
+        border-radius: 18px;
+        box-shadow: 0 14px 28px rgba(11, 25, 87, 0.06);
         cursor: pointer;
         background-color: var(--white);
         padding: 8px;
         border: 1px solid rgba(11, 25, 87, 0.02);
+        aspect-ratio: 4 / 5;
         transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1),
                     box-shadow 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
       }
@@ -450,28 +454,26 @@
       .gallery-item img {
         width: 100%; height: 100%;
         object-fit: cover;
-        border-radius: 10px;
+        border-radius: 12px;
         transition: transform 0.8s ease;
       }
 
       .gallery-item:hover {
         transform: translateY(-8px) scale(1.02);
-        box-shadow: 0 20px 35px rgba(11, 25, 87, 0.1);
+        box-shadow: 0 22px 36px rgba(11, 25, 87, 0.12);
         z-index: 5;
       }
 
       .gallery-item:hover img { transform: scale(1.08); }
-      .gallery-item.h-2 { grid-row: span 2; }
-      .gallery-item.w-2 { grid-column: span 2; }
 
       .gallery-item::before {
         content: "";
         position: absolute;
         inset: 0;
-        background: linear-gradient(transparent, rgba(5, 11, 38, 0.3));
+        background: linear-gradient(180deg, transparent 30%, rgba(5, 11, 38, 0.36));
         opacity: 0;
-        transition: .4s;
-        border-radius: 10px;
+        transition: .35s ease;
+        border-radius: 12px;
       }
       .gallery-item:hover::before { opacity: 1; }
 
@@ -848,7 +850,7 @@
         .location-info { padding: 35px; text-align: center; }
         .btn-maps { margin: 0 auto; }
         .map-iframe { min-height: 350px; }
-        .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 200px; }
+        .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 190px; }
       }
 
       @media (max-width: 768px) {
@@ -856,7 +858,7 @@
         section { padding: 70px 15px; }
         #home h1.main-names { font-size: 2.6em; }
         .section-title-wrap h2 { font-size: 2.4em; }
-        .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; }
+        .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 150px; gap: 12px; }
         .gallery-item { padding: 5px; border-radius: 12px; }
         .dresscode-wrap { padding: 35px 20px; }
         .envelope-title { font-size: 2.5em; }
@@ -912,7 +914,7 @@
             <path d="M62,24 Q50,60 50,85" stroke="#9eccfa" stroke-width="1.5" fill="none" />
             <path d="M36,75 Q50,71 64,75 L58,112 Q50,116 42,112 Z" fill="rgba(255,255,255,0.6)" stroke="#e6d8c7" stroke-width="1.5" />
           </svg>
-          <p class="envelope-hashtag">#PhattiyaPhattharaphong</p>
+          <p class="envelope-hashtag">#Phatthiya Pattarapong</p>
         </div>
       </div>
     </div>
@@ -923,8 +925,8 @@
       <div class="hero-content">
         <div class="hero-monogram">PP</div>
         <h2 class="sub-title">Wedding Invitation</h2>
-        <h1 class="main-names">Phattiya & Phattharaphong</h1>
-        <p class="date">18 มกราคม 2570</p>
+        <h1 class="main-names">Phatthiya  & Pattarapong</h1>
+        <p class="date">17 มกราคม 2570</p>
 
         <div class="hero-countdown">
           <div class="count-box"><span class="num" id="days">0</span><span class="label">วัน</span></div>
@@ -941,7 +943,6 @@
       <div class="section-title-wrap reveal"><h2>Groom & Bride</h2></div>
       <div class="couple-grid">
         <div class="couple-member reveal">
-          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&auto=format&fit=crop" alt="Bride" class="couple-img" />
           <h3>นางสาวภัททิยา บัวเกตุ</h3>
           <span class="nickname">เฟมส์</span>
           <p class="parents">
@@ -951,8 +952,8 @@
         </div>
         <div class="couple-vs reveal">&</div>
         <div class="couple-member reveal">
-          <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=600&auto=format&fit=crop" alt="Groom" class="couple-img" />
-          <h3>ส.ต.ภัทรพงศ์ หมดราคี</h3>
+
+          <h3>ส.ต.พัทรพงศ์ หมดราคี</h3>
           <span class="nickname">ทีน</span>
           <p class="parents">
             <span>คุณพ่อ</span> นายไพศาล หมดราคี<br />
@@ -1022,26 +1023,20 @@
     <section id="gallery">
       <div class="section-title-wrap reveal"><h2>Our Moments</h2></div>
       <div class="gallery-grid">
-        <div class="gallery-item w-2 reveal" onclick="viewImage(this)">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop" alt="Moments 1" />
-        </div>
-        <div class="gallery-item h-2 reveal" onclick="viewImage(this)">
-          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&auto=format&fit=crop" alt="Moments 2" />
+        <div class="gallery-item reveal" onclick="viewImage(this)">
+          <img src="Gallery/099aeec1-0269-4097-bc1a-42127e84e3bd.jfif" alt="Prewedding 1" />
         </div>
         <div class="gallery-item reveal" onclick="viewImage(this)">
-          <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?q=80&w=600&auto=format&fit=crop" alt="Moments 3" />
+          <img src="Gallery/22175710-765d-4afc-823d-03fa53c7b807.jfif" alt="Prewedding 2" />
         </div>
         <div class="gallery-item reveal" onclick="viewImage(this)">
-          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?q=80&w=600&auto=format&fit=crop" alt="Moments 4" />
-        </div>
-        <div class="gallery-item w-2 h-2 reveal" onclick="viewImage(this)">
-          <img src="https://images.unsplash.com/photo-1519225495810-7512c695505a?q=80&w=1200&auto=format&fit=crop" alt="Moments 5" />
+          <img src="Gallery/2492ffb5-6acd-465a-b2eb-641875657edc.jfif" alt="Prewedding 3" />
         </div>
         <div class="gallery-item reveal" onclick="viewImage(this)">
-          <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop" alt="Moments 6" />
+          <img src="Gallery/3d53ca60-5f0f-41cf-a27b-ec0ffe1d9a7f.jfif" alt="Prewedding 4" />
         </div>
-        <div class="gallery-item w-2 reveal" onclick="viewImage(this)">
-          <img src="https://images.unsplash.com/photo-1519225495810-7512c696505a?q=80&w=800&auto=format&fit=crop" alt="Moments 7" />
+        <div class="gallery-item reveal" onclick="viewImage(this)">
+          <img src="Gallery/9569afc0-fa0f-42d6-b7df-0c0a3fb87cbd.jfif" alt="Prewedding 5" />
         </div>
       </div>
     </section>
@@ -1089,7 +1084,7 @@
       <div class="rsvp-section reveal">
         <p style="text-align:center;margin-bottom:20px">กรุณายืนยันการเข้าร่วมงานล่วงหน้า</p>
         <div style="text-align:center">
-          <a href="#" class="rsvp-btn">ยืนยันการเข้าร่วมงาน</a>
+          <a href="https://docs.google.com/forms/d/e/1FAIpQLSf3W-6u6n5IgGOurgHXT15eqTOQx_oDvDSa5Xc-ExW_fYlzkQ/viewform?usp=publish-editor"  target="_blank" rel="noopener noreferrer"class="rsvp-btn">ยืนยันการเข้าร่วมงาน</a>
         </div>
       </div>
     </section>
@@ -1098,7 +1093,7 @@
       <p class="thanks">Thank You</p>
       <p>ขอบคุณที่ร่วมเป็นส่วนหนึ่งในวันสำคัญของเรา ❤️</p>
       <p style="font-size: 0.9em; opacity: 0.8;">ขออภัยหากมิได้เรียนเชิญด้วยตนเอง</p>
-      <p class="footer-signature">Phattiya & Phattharaphong</p>
+      <p class="footer-signature">Phatthiya  & Pattarapong</p>
     </footer>
 
     <!-- Music Button -->
@@ -1171,7 +1166,7 @@
       // ==========================================
       // Countdown Timer
       // ==========================================
-      var targetDate = new Date("2027-01-18T08:09:00").getTime();
+      var targetDate = new Date("2027-01-17T08:09:00").getTime();
 
       function updateCountdown() {
         var now = new Date().getTime();

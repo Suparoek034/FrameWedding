@@ -1060,6 +1060,20 @@
       }
 
       @media (max-width: 768px) {
+        #home {
+          height: auto;
+          min-height: 100vh;
+          padding: 24px 0 64px;
+        }
+        .hero-monogram {
+          width: 96px;
+          height: 96px;
+          margin-bottom: 20px;
+        }
+        .hero-monogram img {
+          width: 96px;
+          height: 96px;
+        }
         .generated-wax-seal { width: 72px; height: 72px; right: -6px; }
         .wax-seal { width: 82px; height: 82px; }
         .couple-member {
@@ -1076,8 +1090,44 @@
           margin: 0;
           border-radius: 16px;
         }
-        .couple-member h3 { font-size: 1.2em; overflow-wrap: anywhere; }
-        .thai-name { font-size: 1.2em; }
+        .couple-member h3 {
+          font-size: clamp(0.76em, 3.5vw, 1.05em);
+          letter-spacing: -0.02em;
+          white-space: nowrap;
+        }
+        .thai-name {
+          font-size: clamp(0.8em, 3.8vw, 1.1em);
+          white-space: nowrap;
+        }
+        .color-palette {
+          flex-wrap: nowrap;
+          gap: clamp(4px, 1.5vw, 10px);
+        }
+        .color-circle {
+          flex: 1 1 0;
+          width: auto;
+          min-width: 0;
+          gap: 8px;
+        }
+        .color-swatch {
+          width: clamp(40px, 12vw, 58px);
+          height: clamp(40px, 12vw, 58px);
+          border-width: 3px;
+        }
+        .color-name {
+          font-size: clamp(0.62rem, 2.8vw, 0.82rem);
+          white-space: nowrap;
+        }
+        .footer-signature {
+          font-size: clamp(1rem, 5.6vw, 1.55rem);
+          letter-spacing: -0.03em;
+          white-space: nowrap;
+        }
+        .luxury-quote p {
+          font-size: clamp(0.78rem, 3.8vw, 1.05rem);
+          letter-spacing: -0.03em;
+          white-space: nowrap;
+        }
         .hero-countdown { gap: 8px; margin-top: 28px; }
         .hero-countdown .count-box { min-width: 68px; padding: 10px 7px; }
         .hero-countdown span.num { font-size: 1.9em; }
@@ -1207,15 +1257,15 @@
       <div class="section-title-wrap reveal"><h2>Schedule</h2></div>
       <div class="timeline-wrap">
         <div class="timeline-item reveal">
-          <span class="time">09:09 น.</span>
+          <span class="time">09:09</span>
           <p class="event-title">แห่ขันหมาก</p>
         </div>
         <div class="timeline-item reveal">
-          <span class="time">10:09 น.</span>
+          <span class="time">10:09</span>
           <p class="event-title">พิธีสงฆ์</p>
         </div>
         <div class="timeline-item reveal">
-          <span class="time">17:00 น.</span>
+          <span class="time">17:00</span>
           <p class="event-title">รับประทานอาหาร (เป็นต้นไป)</p>
         </div>
       </div>
